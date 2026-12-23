@@ -1,0 +1,15 @@
+{"updated":"23 December 2026","name":"Abdul Vadud","initials":"AV","role":"Machine Learning Engineer",
+"intro":"Information Technology undergraduate (class of 2027) building machine-learning and data apps with Python, pandas, scikit-learn and Streamlit.",
+"email":"vadoodhabdul22@gmail.com","github":"https://github.com/vadoodhabdul22-ops","linkedin":"https://linkedin.com/in/abdul-vadud-673ba142a","formspree":"",
+"photo":"assets/photo.jpg","resume":"assets/resume.pdf",
+"highlights":["Python · SQL","pandas · scikit-learn","Streamlit · Flask","Code on GitHub"],
+"about":"I am an Information Technology student at Dhanekula Institute of Engineering and Technology. I have project and training experience in Python, SQL, data analysis, visualization and introductory machine learning. I am looking for an entry-level role in AI/ML or data analytics where I can apply my programming and problem-solving skills.",
+"projects":[
+{"title":"College Placement Prediction","domain":"ML","problem":"Predict college placement outcomes using student data.","solution":"A scikit-learn model with a Streamlit interface that shows predictions.","stack":["Python","NumPy","pandas","scikit-learn","Streamlit"],"evaluation":"","contribution":"","limitations":"","image":"","demo":"","repo":""},
+{"title":"AI Resume Analyzer","domain":"ML","problem":"Analyze the information in resumes.","solution":"A Python app that processes resume data with machine-learning techniques, with a Streamlit interface.","stack":["Python","pandas","NumPy","Machine Learning","Streamlit"],"evaluation":"","contribution":"","limitations":"","image":"","demo":"","repo":""},
+{"title":"Student Management Web App","domain":"Web App","problem":"Manage student records.","solution":"A Flask and MySQL app with an interface to add and view records.","stack":["Python","Flask","MySQL","HTML","CSS","JavaScript","Bootstrap"],"evaluation":"","contribution":"","limitations":"","image":"","demo":"","repo":""}],
+"skills":{"Programming and data":["Python","SQL","pandas","NumPy","Data cleaning","EDA"],"Visualization and BI":["Matplotlib","Seaborn","Power BI","Excel (basic)"],"Machine learning":["scikit-learn","ML fundamentals"],"App development":["Flask","Streamlit","HTML","CSS","JavaScript","Bootstrap"],"Database and tools":["MySQL","Git","GitHub"]},
+"capstone":null,
+"training":[["Calibo AI Academy (training)","Python and SQL, communication and practical learning activities."],["EduSkills","AI-ML Virtual Internship."],["Infosys Springboard","Fundamentals of Responsible AI/ML."]],
+"education":[["B.Tech, Information Technology","Dhanekula Institute of Engineering and Technology. CGPA 7.3, expected 2027."],["Intermediate","P B Siddharth College of Arts & Science. 64%."],["10th","Sri Srinivasa High School. 92%."]],
+"certifications":[],"blog":[]}
